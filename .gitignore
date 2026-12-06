@@ -1,0 +1,26 @@
+# Whitelist: only the portfolio projects are tracked. Everything else in this folder
+# (CV, job description, notes, raw downloads) stays local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/project1_predictive_maintenance/
+!/project2_wind_forecasting_anomaly/
+!/project3_gas_turbine_emissions/
+
+# Datasets: download them yourself (links in each project README)
+**/data/
+
+# Generated artefacts (re-created by running the notebooks)
+**/mlflow*.db
+**/mlruns/
+**/mlartifacts/
+project1_predictive_maintenance/features/
+project1_predictive_maintenance/feature_repo/data/
+
+# Python / editor noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.env

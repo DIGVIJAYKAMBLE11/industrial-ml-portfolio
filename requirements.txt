@@ -1,0 +1,24 @@
+# Tested with Python 3.11 on Windows (CPU only)
+numpy==2.4.6
+pandas==2.3.3
+pyarrow==26.0.1
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+lightgbm==4.7.0
+statsmodels==0.15.0
+prophet==1.5.0
+shap==0.51.0
+matplotlib==3.11.2
+seaborn==0.13.2
+duckdb==2.0.1
+mlflow==3.18.0
+feast==0.69.0
+fastapi==0.165.2
+uvicorn==0.55.0
+httpx==0.29.0
+anthropic==2.17.0
+ipykernel==7.4.0
+# PyTorch CPU build: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+python-dateutil>=2.8,<3
+holidays<0.100
